@@ -35,7 +35,7 @@ The output is `nss-golf-overlay.ovl`.
 
 
 ## Donations
-In case u found this useful or u got a WR or smth... please don't hesitate to leave a small donation at: https://buymeacoffee.com/azalea_
+In case u found this useful or u got a WR or smth... please don't hesitate to leave a small donation [on my buymeacoffee](https://buymeacoffee.com/azalea_)
 
 ## License notes
 
